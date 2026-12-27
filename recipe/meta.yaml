@@ -3,7 +3,7 @@
 
 package:
   name: r-ggquickeda
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 603ef65b9d2e236e58c147b91fecd98add1132f42a35678e94b3948ad6101498
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
